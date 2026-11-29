@@ -1,0 +1,8 @@
+{
+  "name": "orexp-explorer-build",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@rdkit/rdkit": "2026.9.2"
+  }
+}
