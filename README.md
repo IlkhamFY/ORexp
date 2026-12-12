@@ -31,6 +31,8 @@ and `orexp_non_commercial.parquet` (23,527 records from CC BY-NC, CC BY-NC-ND an
 articles without an explicit Creative Commons licence are not released. Fields: [`docs/fields.md`](docs/fields.md);
 licences: [`docs/licences.md`](docs/licences.md).
 
+Computed conformers (ETKDGv3 + MMFF94) for the released structures are in `geometry/` on Hugging Face; [`scripts/geometry/build_mmff.py`](scripts/geometry/build_mmff.py) regenerates them. Record-level corrections of v0.2 are in [`scripts/release_fixes.py`](scripts/release_fixes.py).
+
 ## Get the data
 
 ```python

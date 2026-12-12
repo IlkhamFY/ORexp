@@ -22,7 +22,7 @@ One row per reported specific rotation. Both files share these columns.
 | `racemic_or_relative_name`, `structure_flag` | racemic or relative-configuration name; structure warnings |
 | `literature_value` | value quoted from earlier work for comparison, not measured by the authors |
 | `table_like`, `ee_context` | value read from a table row; enantiomeric-excess text near the value |
-| `tier`, `flag` | quality tier and record flags |
+| `tier`, `flag` | quality tier and record flags (`opposite_signs_same_structure`, `duplicate_of:<record_id>`, `unmarked_literature_value`; several are joined by `;`) |
 | `snippet`, `snippet_verbatim` | source text around the value; present only for CC BY and CC0 articles |
 | `snippet_char_start`, `snippet_char_end` | character offsets of the excerpt in the normalized article text |
 
