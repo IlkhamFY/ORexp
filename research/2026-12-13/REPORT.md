@@ -36,6 +36,10 @@ Common protocol: seed 20261213, v0.3 split assignments (generate on the full ind
 
 [HYPOTHESIS] Robustness of H7: measure every repeat and queries remote under all five assignments, using the same .40 cap and paired component CIs. These are correlated sensitivity estimates, not fresh replications or a change to the H7 rule.
 
+### Validation of the alignment result
+
+[VERIFIED] H8 cleared the registered gate on repeat 0 (`results/alignment.csv`). [HYPOTHESIS] H10: the contrast is robust to training assignment and the forward cutoff. Freeze H8 unchanged. Require positive mean AUROC differences from release mirror ECFP on each of article repeats 1 to 4, mean of those four differences >=.03, component-bootstrap lower bound >0 for that mean and time-split improvement with lower CI >0 (vs mean AUROC of the three released seeds) for KEEP. KILL if mean article advantage <=.01 or temporal point advantage <=0; else WEAK. These assignments reuse structures, not independent validation. Include the measured-pair and within-pair results, non-mirrors, exact mirror and equivalent-SMILES checks and a same-public-training, same-logistic-head baseline using normalized chiral Morgan count differences (radius 2, unfolded). These controls are descriptive. Cost: CPU fits only.
+
 ## 4. Findings
 
 ## 5. Decisions
