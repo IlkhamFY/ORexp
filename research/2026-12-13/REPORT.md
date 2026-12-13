@@ -48,6 +48,10 @@ Common protocol: seed 20261213, v0.3 split assignments (generate on the full ind
 
 [HYPOTHESIS] Final estimand is the registered stratified sample, one vote per successful computation, all 300 attempted regardless of earlier outcomes. Use all released comparators scored by `reproduce.py` (classification threshold strictly >0 for signed predictions, >.5 for probabilities), report H8 as a supplementary comparison. Equalities count as nonpositive for accuracy. No partial-sample decision. If H4 opens, run nested grouped CV separately within each source article fold, pooling outer predictions: this keeps every calibration example and its test set unseen by the same base predictor. A pooled random group split across source folds could feed a meta-training score fitted on a meta-test response into learning. H4 KEEP requires beating both the signed response and released mirror ECFP. The preregistered gate applies to the primary, not any exploratory subsets.
 
+### Volume sensitivity, conditional on what is reproducible
+
+[VERIFIED] `code/reproduce.py` recovers the released endpoint, but v0.3 has no training-size assignments or public values for 2,504 units. [HYPOTHESIS] For H6, check the 5% and 100% endpoints first, then report a public sensitivity, not an extrapolation. Nested uniform article samples on repeat 0 folds 0 to 2, fixed permutations. Approximate the workstation model with 150 trees, default leaf budget, learning rate .05, count ECFP4 plus `cond_feats`, mirror training and probability symmetrization. Include the best H5 descriptor variant by overall AUROC (antisymmetric MR neighbors) and H8. Report mean fold AUROC against log2 article count; cluster CIs conditional on this one set of training draws. No tuning to recover a paper number.
+
 ## 4. Findings
 
 ## 5. Decisions
