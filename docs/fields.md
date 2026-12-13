@@ -33,3 +33,17 @@ One row per reported specific rotation. Both files share these columns.
 - **B**: experimental value attributed to a named or labelled compound.
 - **C**: experimental value without an attributed compound.
 - **X**: literature value quoted for comparison.
+
+## Geometry columns (`geometry/orexp_geom_mmff.parquet`)
+
+One row per conformer.
+
+| Field | Content |
+|---|---|
+| `molblock_uma` | V2000 mol block with the UMA-optimised coordinates; same atom order and bonds as `molblock`. For `mmff_fallback` rows it repeats `molblock`; empty when `uma_geom_source` is `not_computed` |
+| `uma_geom_source` | `uma` (UMA geometry kept), `mmff_fallback` (MMFF geometry kept), `not_computed` (structure not in the UMA run) |
+| `uma_fallback_reason` | why the MMFF geometry was kept: `nonfinite`, `not_converged` or `cip_inverted` |
+| `uma_energy_eV` | UMA energy of the optimised conformer, in eV; only for `uma` rows |
+| `uma_steps` | BFGS steps of the optimisation |
+| `uma_cip_roundtrip_ok` | strict test: the SMILES re-perceived from the 3D coordinates equals the input SMILES |
+| `uma_model` | `uma-s-1p2p1-ft-d4rev` |
