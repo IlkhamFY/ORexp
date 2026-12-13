@@ -30,6 +30,12 @@ Common protocol: seed 20261213, v0.3 split assignments (generate on the full ind
 9. [HYPOTHESIS] H7: mirror-trained ECFP retains information outside even moderate analog support. Use repeat 0 OOF with maximum achiral Tanimoto <.40 to any training unit, including withheld structures (no withheld labels), versus achiral ECFP on identical queries. KEEP if AUROC >=.55, CI excludes .50 above and paired lower bound vs achiral >0; KILL if <=.52 or upper CI <=.55, else WEAK. Secondary: public-only distances for Appendix E; macro within-paper AUROC on mixed-sign papers; whole-component resampling; both members of measured opposite-sign pairs far; stricter exclusion of matching nonempty scaffolds. Cost: one extra distance pass and rescoring.
 10. [HYPOTHESIS] H8: local stereochemical alignment is transferable even without matching whole groups. Represent a center by the oriented exterior product of four ligand feature vectors (sparse substructure indicators including hydrogen). Unlike a single scalar ordering, a determinant allows soft ligand matching and automatically cancels indistinguishable branches. Add across centers, L2 normalize and fit zero-intercept logistic regression, C=1. Compare with the unsigned absolute feature twin and mirror ECFP on OOF repeat 0. KEEP at >=.03 advantage over mirror ECFP with positive paired lower CI; KILL if advantage <=.01, else WEAK. Secondary far stratum as H7. Cost: sparse CPU fits; stop if features too large. No tuning against test labels.
 
+### Mechanism follow-up
+
+[VERIFIED] The caliper control in `results/matched.csv` leaves a gap after matching achiral similarities. [HYPOTHESIS] H9: a shared local orientation, invisible to achiral similarity, accounts for most of that gap. On the same pooled caliper triples define orientation by T(chiral query, neighbor) minus T(mirrored query, neighbor) with chiral Morgan bits. For both neighbors require a nonzero contrast; invert neighbor sign when contrast is negative. KEEP if orientation correction removes >=50% of the raw AUROC gap on those triples, with positive lower bound on attenuation in AUROC units; KILL if it removes <20%; else WEAK. Report coverage and tie rate. Diagnostic only, no new training.
+
+[HYPOTHESIS] Robustness of H7: measure every repeat and queries remote under all five assignments, using the same .40 cap and paired component CIs. These are correlated sensitivity estimates, not fresh replications or a change to the H7 rule.
+
 ## 4. Findings
 
 ## 5. Decisions
