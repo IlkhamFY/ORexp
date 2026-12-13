@@ -44,6 +44,10 @@ Common protocol: seed 20261213, v0.3 split assignments (generate on the full ind
 
 [VERIFIED] The secondary mirror-aligned vote is unusually strong on pair units in `results/anchors.csv`. [HYPOTHESIS] H11: it can orient actual held-out pairs with one fixed panel of three measurements per article, not just independent random draws per target. Restrict to opposite-sign mirror pairs from one paper. For each article with at least four constitutions choose three distinct constitutions uniformly, one measured unit uniformly per constitution, then test all remaining pairs. Twenty seeded panels, one shared panel per article per draw. Primary estimand: average within-pair concordance over panels, exact-zero votes receive half credit; compare to OOF mirror ECFP on the identical pairs, resampling components jointly across draws. KEEP at >=.70 with paired lower CI >0, KILL at <=.60 or upper gain bound <=0, else WEAK. Include plain chiral, achiral and sign-only controls; report abstentions. This is few-shot, not zero-shot. Cost: within-paper votes.
 
+### Physics scoring details before any benchmark response scoring
+
+[HYPOTHESIS] Final estimand is the registered stratified sample, one vote per successful computation, all 300 attempted regardless of earlier outcomes. Use all released comparators scored by `reproduce.py` (classification threshold strictly >0 for signed predictions, >.5 for probabilities), report H8 as a supplementary comparison. Equalities count as nonpositive for accuracy. No partial-sample decision. If H4 opens, run nested grouped CV separately within each source article fold, pooling outer predictions: this keeps every calibration example and its test set unseen by the same base predictor. A pooled random group split across source folds could feed a meta-training score fitted on a meta-test response into learning. H4 KEEP requires beating both the signed response and released mirror ECFP. The preregistered gate applies to the primary, not any exploratory subsets.
+
 ## 4. Findings
 
 ## 5. Decisions
