@@ -40,6 +40,10 @@ Common protocol: seed 20261213, v0.3 split assignments (generate on the full ind
 
 [VERIFIED] H8 cleared the registered gate on repeat 0 (`results/alignment.csv`). [HYPOTHESIS] H10: the contrast is robust to training assignment and the forward cutoff. Freeze H8 unchanged. Require positive mean AUROC differences from release mirror ECFP on each of article repeats 1 to 4, mean of those four differences >=.03, component-bootstrap lower bound >0 for that mean and time-split improvement with lower CI >0 (vs mean AUROC of the three released seeds) for KEEP. KILL if mean article advantage <=.01 or temporal point advantage <=0; else WEAK. These assignments reuse structures, not independent validation. Include the measured-pair and within-pair results, non-mirrors, exact mirror and equivalent-SMILES checks and a same-public-training, same-logistic-head baseline using normalized chiral Morgan count differences (radius 2, unfolded). These controls are descriptive. Cost: CPU fits only.
 
+### Common-anchor falsifier
+
+[VERIFIED] The secondary mirror-aligned vote is unusually strong on pair units in `results/anchors.csv`. [HYPOTHESIS] H11: it can orient actual held-out pairs with one fixed panel of three measurements per article, not just independent random draws per target. Restrict to opposite-sign mirror pairs from one paper. For each article with at least four constitutions choose three distinct constitutions uniformly, one measured unit uniformly per constitution, then test all remaining pairs. Twenty seeded panels, one shared panel per article per draw. Primary estimand: average within-pair concordance over panels, exact-zero votes receive half credit; compare to OOF mirror ECFP on the identical pairs, resampling components jointly across draws. KEEP at >=.70 with paired lower CI >0, KILL at <=.60 or upper gain bound <=0, else WEAK. Include plain chiral, achiral and sign-only controls; report abstentions. This is few-shot, not zero-shot. Cost: within-paper votes.
+
 ## 4. Findings
 
 ## 5. Decisions
