@@ -1,0 +1,57 @@
+{
+  "attempted": 300,
+  "unit_status": {
+    "ok": 300
+  },
+  "conformer_status": {
+    "ok": 782,
+    "outside 3 kcal/mol": 47,
+    "duplicate": 25
+  },
+  "starts": 854,
+  "prescreen": {
+    "MMFF94": 294,
+    "UFF": 6
+  },
+  "temperature_default": 15,
+  "alpb": {
+    "ch2cl2": 50,
+    "chcl3": 190,
+    "methanol": 38,
+    "gas": 1,
+    "ethanol": 7,
+    "thf": 4,
+    "water": 4,
+    "acetone": 2,
+    "dmso": 1,
+    "ethylacetate": 2,
+    "acetonitrile": 1
+  },
+  "retained_per_valid_unit": {
+    "3": 206,
+    "2": 70,
+    "1": 24
+  },
+  "both_signs": 163,
+  "mean_opposes_minimum": 28,
+  "cancellation_ge_half": 70,
+  "abs_alpha_lt_10": 41,
+  "abs_alpha_ge_50": 138,
+  "worker_wall_s": {
+    "sum": 1838.3836869519987,
+    "mean": 6.127945623173329,
+    "median": 5.3210548064998875,
+    "max": 27.983971708000013
+  },
+  "first_5_worker_wall_s": [
+    4.797252197000034,
+    1.5267781280000463,
+    4.917001073999927,
+    6.310542729000076,
+    11.05914924000001
+  ],
+  "seconds_per_stage_summed": {
+    "geom_s": 1078.7880269490006,
+    "resp_s": 664.9854699309972
+  }
+}

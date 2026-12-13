@@ -1,0 +1,7 @@
+record_id,pmcid,doi,source_part,compound_label,smiles,solvent,T,value_deg
+ORa87788c83ba0,PMC10028602,10.1021/acs.joc.2c03012,si,20b,CC1(C)C(=O)[C@]2(C)CC[C@H]1C2,acetone,27,-41.5
+OR0a0125b0b4db,PMC12581009,10.3762/bjoc.21.175,si,21,O=C1C(C(F)(F)F)=C[C@H]2CO[C@@H]1O2,dichloromethane,28,-292
+ORfc10fba37f10,PMC7287629,10.3390/ma13102393,main,1,O=C1C=N[C@@H]2CCCC[C@H]2N1,dichloromethane,20,-238
+OR34eaa82ed66d,PMC11969547,10.1021/jacs.4c16769,si,(+)-1f,C[C@]12CCC(=O)C[C@@H]1CCC2=O,chloroform,23,44
+ORe8462bb7b0e9,PMC6268480,10.3390/molecules17021617,main,4a,C[C@]1(c2ccccc2)CO1,chloroform,24.3,20.4
+OR77d2f0c0d5b6,PMC6146909,10.1002/anie.201803372,si,(R)-4,O=C1CC[C@@H]2c3[nH]c4ccccc4c3CCN12,chloroform,20,221

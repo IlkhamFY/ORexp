@@ -1,0 +1,7 @@
+record_id,pmcid,doi,source_part,compound_label,smiles,solvent,T,value_deg,idx,order,alpb,kelvin,n_embed,n_start,n_conf,alpha,status,prescreen,alpha_minimum,flip,max_weight,cancellation,alpha_abs_mean,wall_s,matched
+ORa87788c83ba0,PMC10028602,10.1021/acs.joc.2c03012,si,20b,CC1(C)C(=O)[C@]2(C)CC[C@H]1C2,acetone,27,-41.5,ORa87788c83ba0,1,acetone,300.15,2,1,1,-9.28,ok,MMFF94,-9.28,0,1.0,0.0,9.28,0.7864633200000526,True
+OR0a0125b0b4db,PMC12581009,10.3762/bjoc.21.175,si,21,O=C1C(C(F)(F)F)=C[C@H]2CO[C@@H]1O2,dichloromethane,28,-292,OR0a0125b0b4db,2,ch2cl2,301.15,1,1,1,-318.35,ok,MMFF94,-318.35,0,1.0,0.0,318.35,0.558819600999982,True
+ORfc10fba37f10,PMC7287629,10.3390/ma13102393,main,1,O=C1C=N[C@@H]2CCCC[C@H]2N1,dichloromethane,20,-238,ORfc10fba37f10,3,ch2cl2,293.15,4,1,1,-406.08,ok,MMFF94,-406.08,0,1.0,0.0,406.08,0.5934418729999607,True
+OR34eaa82ed66d,PMC11969547,10.1021/jacs.4c16769,si,(+)-1f,C[C@]12CCC(=O)C[C@@H]1CCC2=O,chloroform,23,44,OR34eaa82ed66d,4,chcl3,296.15,6,1,1,-111.61,ok,MMFF94,-111.61,0,1.0,0.0,111.61,0.7798776540000745,False
+ORe8462bb7b0e9,PMC6268480,10.3390/molecules17021617,main,4a,C[C@]1(c2ccccc2)CO1,chloroform,24.3,20.4,ORe8462bb7b0e9,5,chcl3,297.45,2,1,1,52.79,ok,MMFF94,52.79,0,1.0,0.0,52.79,0.5086255309998933,True
+OR77d2f0c0d5b6,PMC6146909,10.1002/anie.201803372,si,(R)-4,O=C1CC[C@@H]2c3[nH]c4ccccc4c3CCN12,chloroform,20,221,OR77d2f0c0d5b6,6,chcl3,293.15,4,1,1,-54.85,ok,MMFF94,-54.85,0,1.0,0.0,54.85,1.2027530380000826,False
