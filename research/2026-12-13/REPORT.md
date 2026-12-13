@@ -23,6 +23,13 @@ Common protocol: seed 20261213, v0.3 split assignments (generate on the full ind
 7. [HYPOTHESIS] Anchoring: three other-constitution anchors, five draws per target, compare a structural vote to majority and fraction positive. KEEP if AUROC gains >=.02 over fraction with positive lower CI and also beats majority, KILL if gain <=0, else WEAK. Fixed primary: weight signs by exp(5 times chiral similarity); also achiral vote, mirror-aware vote and simple target-probability blend. Average AUROCs across draws, not probabilities. Cost: local similarities only.
 8. [HYPOTHESIS] H6 optional, last: reproduce Appendix D endpoints before extrapolating. KEEP if log-linear article growth projects .70 by 25,000 articles with positive lower slope CI, KILL if slope upper bound <=0, otherwise WEAK. Do not extrapolate if original training protocol cannot be reproduced. Cost: many full fits.
 
+### Extension before scoring any similarity subset of the mirror model
+
+[VERIFIED] `results/models.csv` shows that the public mirror model, unlike the primary neighbor model of Appendix E, ranks signs above chance in the full article folds. [HYPOTHESIS] A result on plain neighbors cannot localize another model's signal. These tests supplement, not replace, the registered diagnostics.
+
+9. [HYPOTHESIS] H7: mirror-trained ECFP retains information outside even moderate analog support. Use repeat 0 OOF with maximum achiral Tanimoto <.40 to any training unit, including withheld structures (no withheld labels), versus achiral ECFP on identical queries. KEEP if AUROC >=.55, CI excludes .50 above and paired lower bound vs achiral >0; KILL if <=.52 or upper CI <=.55, else WEAK. Secondary: public-only distances for Appendix E; macro within-paper AUROC on mixed-sign papers; whole-component resampling; both members of measured opposite-sign pairs far; stricter exclusion of matching nonempty scaffolds. Cost: one extra distance pass and rescoring.
+10. [HYPOTHESIS] H8: local stereochemical alignment is transferable even without matching whole groups. Represent a center by the oriented exterior product of four ligand feature vectors (sparse substructure indicators including hydrogen). Unlike a single scalar ordering, a determinant allows soft ligand matching and automatically cancels indistinguishable branches. Add across centers, L2 normalize and fit zero-intercept logistic regression, C=1. Compare with the unsigned absolute feature twin and mirror ECFP on OOF repeat 0. KEEP at >=.03 advantage over mirror ECFP with positive paired lower CI; KILL if advantage <=.01, else WEAK. Secondary far stratum as H7. Cost: sparse CPU fits; stop if features too large. No tuning against test labels.
+
 ## 4. Findings
 
 ## 5. Decisions
