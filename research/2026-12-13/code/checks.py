@@ -133,6 +133,12 @@ def provenance():
     )
     clashes = repeats["min"] * repeats["max"] < 0
     small = repeats["median"].abs() < 10
+    replicated = sodium.merge(repeats.reset_index(), on=keys)
+    deviations = (replicated.value_deg - replicated["median"]).abs()
+    mad = deviations.groupby([replicated[c] for c in keys]).median()
+    replicated[replicated["min"] * replicated["max"] < 0][
+        ["record_id", "pmcid", "value_deg", "solvent", "inchikey"]
+    ].to_csv("audit/replicate_opposition.csv", index=False)
     c = sodium[
         (sodium.solvent == "chloroform")
         & sodium.concentration_unit.str.startswith("g/")
@@ -165,6 +171,7 @@ def provenance():
         missing_T=a.temperature_C.isna().mean(),
         room_T=a.temperature_C.between(20, 25).mean(),
         repeat_groups=len(repeats),
+        median_group_MAD=mad.median(),
         opposed=clashes.sum(),
         repeat_median_range=(repeats["max"] - repeats["min"]).median(),
         small_groups=small.sum(),
