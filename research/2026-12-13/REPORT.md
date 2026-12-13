@@ -1,0 +1,42 @@
+# ORexp: what leaves with the article?
+
+## 1. Executive summary
+
+Pending the tests below.
+
+## 2. Environment and provenance
+
+[FROM PROJECT RECORDS] Target: ORexp v0.3, public valued units only. No release edits or reconstructions. AI audit only.
+
+## 3. Pre-registration log
+
+The following decisions precede outcome analysis. Use the timestamp of the first commit of this file (New York time). [FROM PROJECT RECORDS] Appendix A rules out geometry-only swaps, MAP4C, ChiDeK defaults, extra noisy tiers and generic ensembles as primary lines. No neural training. Costs below are planning assumptions [HYPOTHESIS]. Code, estimates and deviations follow separately.
+
+Common protocol: seed 20261213, v0.3 split assignments (generate on the full index, mask unavailable labels after splitting); binary 2048-bit radius-2 Morgan for neighbor diagnostics. Repeat 0 pooled out-of-fold (OOF) unless specified; table reproduction instead averages instance metrics. Use 2,000 article-cluster bootstrap draws, paired weights on all contrasts, percentile 95% intervals, half credit for ties. Cluster by benchmark article, and for pair tasks by connected article component. No claim that conditioning establishes causality. Diagnostics and AI audit screens are descriptive, not tests of new mechanisms.
+
+1. [HYPOTHESIS] H1: matching by structural similarity suffices. In enantiomer seeds 0 to 4 take each unit's first test appearance, only when both same- and other-paper maxima fall in the same bin [0,.4), [.4,.5), [.5,.6), [.6,.7), [.7,1]. Compare similarity-weighted achiral 5-NN (up to five available per pool) on identical queries. KEEP if in every bin of at least 300 distinct units the same minus other AUROC gap has absolute value <=.03 and CI covers zero. KILL if gap >=.08 with CI excluding zero in at least two such bins. Otherwise WEAK, including insufficient overlap. Secondary: nonempty Murcko match to each nearest neighbor; same-bin-only retrieval within both pools even when maxima differ; near-exact matched 1-NN (absolute Tanimoto difference <=.01) as equal-count control. If killed, restrict by solvent, temperature (within 3 C), concentration (factor two), magnitude (factor two, diagnostic only); author/route require source evidence. Estimate fraction of above-chance unrestricted achiral 5-NN AUROC lost on banning same-paper neighbors, not a causal fraction for trained models. Cost: two fingerprint searches.
+2. [HYPOTHESIS] H2: measured magnitude >=10 degrees in absolute value, blank ee text and chloroform or methanol jointly lift article sign AUROC at least .05. Fix mirror-trained symmetrized ECFP as primary from Appendix D. KEEP at >=.05 and lower paired CI >0, KILL below .02, else WEAK. Also separate restrictions, pair endpoints, six subgroup tables and weighted increasing isotonic summaries (not predictions). Cost: rescoring only.
+3. [HYPOTHESIS] H3: an ensemble response beats the best released ML comparator. Before response calculations freeze a seeded round-robin 300-unit sample across achiral maximum similarity (<.4, .4 to <.55, >=.55) and magnitude (<10, 10 to <50, >=50), first repeat folds 0 to 2 for common coverage, neutral closed-shell single components, <=30 heavy atoms and <=6 rotors. Report population coverage. Verify wavelength 589.3 nm and convention on three independent reference structures before scoring; never tune sign against test data. Prefer sTD-DFT-xTB with GFN2/ALPB weights, otherwise explicitly document a distinct fallback. Time first five, aim for >=150 in frozen order, no replacing failures. Primary accuracy vs strongest same-unit released accuracy (reselect maximum within bootstrap), AUROC, Spearman, strata including rigid (<=1 rotor), cancellation, |computed|>=50. KEEP accuracy >=.65, lower CI >=.58 and advantage >=.08 with positive lower CI. KILL if accuracy CI includes .55 and difference CI includes zero, or upper difference bound <=0. Else WEAK (including a positive gain with accuracy CI spanning .55); insufficient calibration or <150 is pilot only, no decision. Cost: gate first, then linear in successful conformers.
+4. [HYPOTHESIS] H4 only after eligible non-KILL H3: nested grouped five-fold logistic regression on computed sign, signed log magnitude, mirror ECFP logit and rotors, inner grouped three-fold choice C=.1,1,10 by AUROC. KEEP >=.05 above both parents with positive paired lower bounds, KILL if neither improves, else WEAK. Cost: small CPU fits.
+5. [HYPOTHESIS] H5: signed group-refractivity ordering (radius 3) beats mirror ECFP. Fixed mirror-odd logistic regression vs matched CIP ordering, single-centre breakdown, antisymmetric neighbor and achiral controls. Primary all repeat 0 folds pooled. KEEP AUROC >=.60 and >=.03 above mirror ECFP with paired lower CI >0; KILL if <=.01 above mirror ECFP (including worse), else WEAK. Report plain ECFP too. Cost: one descriptor pass and CPU fits.
+6. [HYPOTHESIS] Relative sign: learn opposite vs equal on same-solvent measured mirrors, other stereoisomers and same-scaffold series inside training folds. Evaluate separately, especially nonmirror stereoisomers, against an achiral twin and disagreement probability derived from mirror ECFP. KEEP if nonmirror AUROC >=.60 and paired lower bound for improvement over both >0, KILL if <=.52 or below both, else WEAK. Cost: five small fits per variant.
+7. [HYPOTHESIS] Anchoring: three other-constitution anchors, five draws per target, compare a structural vote to majority and fraction positive. KEEP if AUROC gains >=.02 over fraction with positive lower CI and also beats majority, KILL if gain <=0, else WEAK. Fixed primary: weight signs by exp(5 times chiral similarity); also achiral vote, mirror-aware vote and simple target-probability blend. Average AUROCs across draws, not probabilities. Cost: local similarities only.
+8. [HYPOTHESIS] H6 optional, last: reproduce Appendix D endpoints before extrapolating. KEEP if log-linear article growth projects .70 by 25,000 articles with positive lower slope CI, KILL if slope upper bound <=0, otherwise WEAK. Do not extrapolate if original training protocol cannot be reproduced. Cost: many full fits.
+
+## 4. Findings
+
+## 5. Decisions
+
+## 6. Data quality (AI audit)
+
+## 7. Proposed manuscript changes
+
+## 8. Figures
+
+## 9. Open questions
+
+## 10. Nibi job specifications
+
+## 11. Proposed project notes
+
+All hypotheses untested at registration.
