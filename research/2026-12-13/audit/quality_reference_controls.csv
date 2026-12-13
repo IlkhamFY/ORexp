@@ -1,0 +1,4 @@
+evidence,record_id,pmcid,licence,source_part,tier,value_deg,idx,unit_value,temperature_C,wavelength_nm,concentration,concentration_unit,solvent,inchikey,literature_value,flag,snippet_verbatim
+[VERIFIED] AI audit screen,OR4c4055e046e1,PMC8895408,CC BY-NC-ND,si,A,-16.0,12175,-16.0,24.0,589.0,1.0,g/100 mL (assumed),chloroform,NPAQSHQKEVLBSL-DHIUTWEWSA-N,False,unmarked_literature_value,False
+[VERIFIED] AI audit screen,OR6e89c637a9a2,PMC7155093,CC BY-NC,si,A,23.2,8302,23.5,26.0,589.0,0.5,g/100 mL (assumed),dichloromethane,JNLLBMUHOJPZON-NSHDSACASA-N,False,,False
+[VERIFIED] AI audit screen,OR848c60d2be73,PMC7155093,CC BY-NC,si,A,23.8,8302,23.5,26.0,589.0,0.48,g/100 mL (assumed),dichloromethane,JNLLBMUHOJPZON-NSHDSACASA-N,False,,False

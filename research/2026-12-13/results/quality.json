@@ -1,0 +1,346 @@
+{
+  "evidence": "[VERIFIED] AI audit screens, not adjudications",
+  "public": {
+    "records": 81542,
+    "papers": 8134,
+    "units": 21076
+  },
+  "A": {
+    "records": 22578,
+    "papers": 2446,
+    "units": 21076
+  },
+  "visible_A": {
+    "records": 15366,
+    "papers": 1950,
+    "units": 14378
+  },
+  "concentration": {
+    "low": {
+      "public": {
+        "records": 811,
+        "papers": 248,
+        "units": 86
+      },
+      "A": {
+        "records": 105,
+        "papers": 42,
+        "units": 86
+      }
+    },
+    "high": {
+      "public": {
+        "records": 28,
+        "papers": 18,
+        "units": 0
+      },
+      "A": {
+        "records": 0,
+        "papers": 0,
+        "units": 0
+      }
+    },
+    "percent_basis": {
+      "public": {
+        "records": 27,
+        "papers": 11,
+        "units": 1
+      },
+      "A": {
+        "records": 1,
+        "papers": 1,
+        "units": 1
+      }
+    },
+    "other_explicit_unit": {
+      "public": {
+        "records": 0,
+        "papers": 0,
+        "units": 0
+      },
+      "A": {
+        "records": 0,
+        "papers": 0,
+        "units": 0
+      }
+    },
+    "all": {
+      "public": {
+        "records": 866,
+        "papers": 277,
+        "units": 87
+      },
+      "A": {
+        "records": 106,
+        "papers": 43,
+        "units": 87
+      }
+    },
+    "tail": {
+      "public": {
+        "records": 839,
+        "papers": 266,
+        "units": 86
+      },
+      "A": {
+        "records": 105,
+        "papers": 42,
+        "units": 86
+      }
+    },
+    "mg": {
+      "public": {
+        "records": 621,
+        "papers": 74,
+        "units": 135
+      },
+      "A": {
+        "records": 198,
+        "papers": 26,
+        "units": 135
+      }
+    },
+    "assumed": {
+      "public": {
+        "records": 80404,
+        "papers": 8011,
+        "units": 20846
+      },
+      "A": {
+        "records": 22276,
+        "papers": 2405,
+        "units": 20846
+      }
+    },
+    "matched_assumed": {
+      "public": {
+        "records": 57145,
+        "papers": 6541,
+        "units": 14213
+      },
+      "A": {
+        "records": 15134,
+        "papers": 1918,
+        "units": 14213
+      }
+    },
+    "complete_unit_medians": 21058,
+    "visible_matches": {
+      "records": 705,
+      "papers": 227,
+      "units": 75
+    },
+    "control": {
+      "records": 25,
+      "papers": 1,
+      "units": 0
+    },
+    "control_A": {
+      "records": 22,
+      "papers": 1,
+      "units": 0
+    },
+    "control_matching_keys": 0
+  },
+  "A_with_ee": 5882,
+  "ee": {
+    "visible_with_context": 3185,
+    "contrast": {
+      "records": 40,
+      "papers": 11,
+      "units": 39
+    },
+    "matches_comparison": {
+      "records": 6,
+      "papers": 2,
+      "units": 6
+    },
+    "spot": {
+      "records": 10,
+      "papers": 10,
+      "units": 10
+    },
+    "retained_pct": {
+      "records": 6,
+      "papers": 2,
+      "units": 6
+    },
+    "switched_at_95": 0,
+    "spot_matches_comparison": 2
+  },
+  "literature": {
+    "literal_anywhere": {
+      "records": 403,
+      "papers": 141,
+      "units": 348
+    },
+    "literal_near": {
+      "records": 389,
+      "papers": 138,
+      "units": 336
+    },
+    "directional": {
+      "records": 24,
+      "papers": 5,
+      "units": 20
+    },
+    "explicit": {
+      "records": 20,
+      "papers": 4,
+      "units": 18
+    },
+    "sole_record": {
+      "records": 11,
+      "papers": 5,
+      "units": 11
+    },
+    "reasons": {
+      "inline_lit": 14,
+      "preceding_lit_reference": 6,
+      "preceding_numeric_reference": 4
+    },
+    "prior_controls": {
+      "records": 3,
+      "papers": 2,
+      "units": 2
+    }
+  },
+  "duplicates": {
+    "records": 10,
+    "papers": 5,
+    "units": 4,
+    "groups": 5,
+    "flagged_duplicate": 3,
+    "flagged_literature": 1
+  },
+  "sign": {
+    "initial_name": {
+      "public": {
+        "records": 1443,
+        "papers": 358,
+        "units": 176
+      },
+      "A": {
+        "records": 185,
+        "papers": 40,
+        "units": 176
+      },
+      "public_conflict": {
+        "records": 63,
+        "papers": 30,
+        "units": 0
+      },
+      "A_conflict": {
+        "records": 0,
+        "papers": 0,
+        "units": 0
+      },
+      "unit_conflict": {
+        "records": 0,
+        "papers": 0,
+        "units": 0
+      }
+    },
+    "any_name": {
+      "public": {
+        "records": 1728,
+        "papers": 411,
+        "units": 243
+      },
+      "A": {
+        "records": 262,
+        "papers": 58,
+        "units": 243
+      },
+      "public_conflict": {
+        "records": 109,
+        "papers": 40,
+        "units": 4
+      },
+      "A_conflict": {
+        "records": 4,
+        "papers": 2,
+        "units": 4
+      },
+      "unit_conflict": {
+        "records": 4,
+        "papers": 2,
+        "units": 4
+      }
+    },
+    "initial_label": {
+      "public": {
+        "records": 819,
+        "papers": 126,
+        "units": 213
+      },
+      "A": {
+        "records": 221,
+        "papers": 33,
+        "units": 213
+      },
+      "public_conflict": {
+        "records": 28,
+        "papers": 14,
+        "units": 2
+      },
+      "A_conflict": {
+        "records": 3,
+        "papers": 3,
+        "units": 2
+      },
+      "unit_conflict": {
+        "records": 3,
+        "papers": 3,
+        "units": 2
+      }
+    }
+  },
+  "stereo": {
+    "RS": {
+      "records": 19290,
+      "papers": 1569,
+      "units": 18085
+    },
+    "single": {
+      "records": 10325,
+      "papers": 964,
+      "units": 9603
+    },
+    "single_conflict": {
+      "records": 0,
+      "papers": 0,
+      "units": 0
+    },
+    "RS_conflict": {
+      "records": 2,
+      "papers": 2,
+      "units": 2
+    },
+    "legacy_only": {
+      "records": 502,
+      "papers": 82,
+      "units": 487
+    },
+    "DL_tokens": {
+      "records": 1758,
+      "papers": 334,
+      "units": 1600
+    },
+    "DL": {
+      "records": 926,
+      "papers": 220,
+      "units": 822
+    },
+    "DL_conflict": {
+      "records": 0,
+      "papers": 0,
+      "units": 0
+    },
+    "DL_families": {
+      "hexopyranose": 699,
+      "amino": 183,
+      "pentofuranose": 44
+    }
+  }
+}

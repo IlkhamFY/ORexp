@@ -1,0 +1,11 @@
+evidence,record_id,pmcid,licence,source_part,tier,value_deg,idx,unit_value,inchikey,temperature_C,wavelength_nm,concentration,concentration_unit,solvent,flag,snippet_verbatim
+[VERIFIED] AI audit screen,OR1961c50e293e,PMC11894651,CC BY,si,A,-46.5,3116,-46.5,DELVIDJTOALUEW-KRWDZBQOSA-N,22.0,589.0,1.2,g/100 mL (assumed),chloroform,duplicate_of:ORa3207416cdde,True
+[VERIFIED] AI audit screen,OR1f675a4c8d23,PMC12610577,CC BY,main,A,-10.6,2211,-10.6,CGTBUYCHHZHYBU-HNNXBMFYSA-N,25.0,589.0,1.1,g/100 mL (assumed),chloroform,,True
+[VERIFIED] AI audit screen,OR4c4055e046e1,PMC8895408,CC BY-NC-ND,si,A,-16.0,12175,-16.0,NPAQSHQKEVLBSL-DHIUTWEWSA-N,24.0,589.0,1.0,g/100 mL (assumed),chloroform,unmarked_literature_value,False
+[VERIFIED] AI audit screen,OR61c087752118,PMC12610577,CC BY,main,A,-10.6,2211,-10.6,CGTBUYCHHZHYBU-HNNXBMFYSA-N,20.0,589.0,1.1,g/100 mL (assumed),chloroform,duplicate_of:OR1f675a4c8d23,True
+[VERIFIED] AI audit screen,OR83b1474d61c1,PMC12124433,CC BY-NC,si,A,-49.8,18894,-49.8,VGEMNQLNSDAXFV-INIZCTEOSA-N,25.0,589.0,1.0,g/100 mL (assumed),methanol,,False
+[VERIFIED] AI audit screen,OR98783cdf1a9a,PMC12124433,CC BY-NC,si,A,-49.8,18894,-49.8,VGEMNQLNSDAXFV-INIZCTEOSA-N,23.0,589.0,1.0,g/100 mL (assumed),methanol,duplicate_of:OR83b1474d61c1,False
+[VERIFIED] AI audit screen,ORa01d444ff3a7,PMC11207095,CC BY,main,A,-10.59,,,CGTBUYCHHZHYBU-HNNXBMFYSA-N,,,1.13,g/100 mL (assumed),chloroform,,True
+[VERIFIED] AI audit screen,ORa3207416cdde,PMC11894651,CC BY,si,A,-46.5,3116,-46.5,DELVIDJTOALUEW-KRWDZBQOSA-N,25.0,589.0,1.2,g/100 mL (assumed),chloroform,,True
+[VERIFIED] AI audit screen,ORa4859ae1bfe9,PMC8895408,CC BY-NC-ND,si,A,-16.0,12175,-16.0,NPAQSHQKEVLBSL-DHIUTWEWSA-N,25.0,589.0,1.0,g/100 mL (assumed),chloroform,,False
+[VERIFIED] AI audit screen,ORf12b0c0f9de9,PMC11207095,CC BY,main,A,-10.59,2211,-10.6,CGTBUYCHHZHYBU-HNNXBMFYSA-N,25.0,589.0,1.96,g/100 mL (assumed),chloroform,,True

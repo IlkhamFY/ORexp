@@ -1,0 +1,26 @@
+evidence,record_id,pmcid,licence,source_part,tier,value_deg,idx,unit_value,temperature_C,wavelength_nm,concentration,concentration_unit,solvent,c_g_per_100mL
+[VERIFIED] AI audit screen,OR02253eae6927,PMC3915196,CC BY,main,A,7.5,,,,,23.8,mg/mL,dichloromethane,2.38
+[VERIFIED] AI audit screen,OR0d011fcc6fbe,PMC3915196,CC BY,main,B,5.9,,,,,4.4,mg/mL,dichloromethane,0.44000000000000006
+[VERIFIED] AI audit screen,OR13386644e0a3,PMC3915196,CC BY,main,A,7.7,,,,,8.3,mg/mL,dichloromethane,0.8300000000000001
+[VERIFIED] AI audit screen,OR195402efa8d9,PMC3915196,CC BY,main,A,25.8,,,,,3.7,mg/mL,dichloromethane,0.37
+[VERIFIED] AI audit screen,OR2384186411ab,PMC3915196,CC BY,main,A,2.6,,,,,11.7,mg/mL,dichloromethane,1.17
+[VERIFIED] AI audit screen,OR2b67dd32d01f,PMC3915196,CC BY,main,A,8.8,,,,,2.2,mg/mL,dichloromethane,0.22000000000000003
+[VERIFIED] AI audit screen,OR33c4eed3300d,PMC3915196,CC BY,main,A,2.1,,,,,1.8,mg/mL,dichloromethane,0.18
+[VERIFIED] AI audit screen,OR3a46af195052,PMC3915196,CC BY,main,A,2.4,,,,,3.9,mg/mL,dichloromethane,0.39
+[VERIFIED] AI audit screen,OR5c322223a607,PMC3915196,CC BY,main,A,-5.9,,,,,21.8,mg/mL,dichloromethane,2.18
+[VERIFIED] AI audit screen,OR66095c38942d,PMC3915196,CC BY,main,A,-8.6,,,,,2.8,mg/mL,dichloromethane,0.27999999999999997
+[VERIFIED] AI audit screen,OR7764c1040d37,PMC3915196,CC BY,main,A,5.2,,,,,4.4,mg/mL,dichloromethane,0.44000000000000006
+[VERIFIED] AI audit screen,OR77dd600cb2e9,PMC3915196,CC BY,main,A,-14.7,,,,,5.5,mg/mL,dichloromethane,0.55
+[VERIFIED] AI audit screen,OR78e0980d60cc,PMC3915196,CC BY,main,B,-2.2,,,,,3.2,mg/mL,dichloromethane,0.32
+[VERIFIED] AI audit screen,OR799decf6f969,PMC3915196,CC BY,main,B,15.3,,,,,3.4,mg/mL,dichloromethane,0.33999999999999997
+[VERIFIED] AI audit screen,OR8f1df3fec735,PMC3915196,CC BY,main,A,-2.2,,,,,1.7,mg/mL,dichloromethane,0.16999999999999998
+[VERIFIED] AI audit screen,OR99c3a3cc2db7,PMC3915196,CC BY,main,A,-8.0,,,,,4.4,mg/mL,dichloromethane,0.44000000000000006
+[VERIFIED] AI audit screen,ORa007c018a527,PMC3915196,CC BY,main,A,-24.5,,,,,3.5,mg/mL,dichloromethane,0.35
+[VERIFIED] AI audit screen,ORa1c7242dd732,PMC3915196,CC BY,main,A,-16.0,,,,,3.3,mg/mL,dichloromethane,0.32999999999999996
+[VERIFIED] AI audit screen,ORa50f968d42c8,PMC3915196,CC BY,main,A,-4.9,,,,,11.0,mg/mL,dichloromethane,1.1
+[VERIFIED] AI audit screen,ORa72c60333164,PMC3915196,CC BY,main,A,19.2,,,,,7.6,mg/mL,dichloromethane,0.76
+[VERIFIED] AI audit screen,ORb9509b7f87da,PMC3915196,CC BY,main,A,7.4,,,,,7.9,mg/mL,dichloromethane,0.79
+[VERIFIED] AI audit screen,ORe0ef64e9c5c8,PMC3915196,CC BY,main,A,-8.4,,,,,2.3,mg/mL,dichloromethane,0.22999999999999998
+[VERIFIED] AI audit screen,ORe84261496e03,PMC3915196,CC BY,main,A,-6.4,,,,,5.8,mg/mL,dichloromethane,0.58
+[VERIFIED] AI audit screen,ORf3c01a4c2bc2,PMC3915196,CC BY,main,A,-3.3,,,,,7.7,mg/mL,dichloromethane,0.77
+[VERIFIED] AI audit screen,ORffb3498d888d,PMC3915196,CC BY,main,A,14.3,,,,,3.6,mg/mL,dichloromethane,0.36
