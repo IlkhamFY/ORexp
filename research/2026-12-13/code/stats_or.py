@@ -7,7 +7,7 @@ from inputs import SEED
 
 class Bootstrap:
     def __init__(self, groups, draws=2000, seed=SEED):
-        self.group, ids = pd.factorize(groups, sort=True)
+        self.group, ids = pd.factorize(np.asarray(groups), sort=True)
         assert min(self.group) >= 0
         n = len(ids)
         rng = np.random.default_rng(seed)
