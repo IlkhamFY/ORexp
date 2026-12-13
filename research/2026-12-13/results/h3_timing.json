@@ -1,0 +1,17 @@
+{
+  "source": "Bash time for sequential VM batch commands, excluding reference gate and QC",
+  "workers": 3,
+  "threads_per_worker": 1,
+  "stages": [
+    {"command": "python code/h3_run.py --limit 5", "wall_s": 16.205, "user_s": 27.292, "system_s": 0.686},
+    {"command": "python code/h3_run.py --limit 150", "wall_s": 318.642, "user_s": 781.075, "system_s": 15.901},
+    {"command": "python code/h3_run.py --limit 300", "wall_s": 292.415, "user_s": 844.722, "system_s": 17.566},
+    {"command": "python code/h3_ethanol.py", "wall_s": 18.063, "user_s": 39.760, "system_s": 1.141}
+  ],
+  "wall_s": 645.325,
+  "cpu_hours": 0.48003972222222224,
+  "output_sha256": {
+    "h3_units.csv": "c672e6ba0f90280226bfdf79084a7b4620071437a0fb66e46b14596d5efe5f21",
+    "h3_conformers.csv": "b1bbc294f72b883be5e86667c748adee259ab7c8f0a8635c91d4854833b804b9"
+  }
+}
