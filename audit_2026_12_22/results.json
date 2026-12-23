@@ -1,0 +1,690 @@
+{
+ "scope": {
+  "date": "2026-12-23",
+  "ORexp": {
+   "source": "HF ilkhamfy/ORexp",
+   "revision": "109132a605c87e18236ff54ab0e262f9591f342e"
+  },
+  "IRexp": {
+   "source": "HF ilkhamfy/IRexp",
+   "revision": "9e7e6564653912afdf2b0fb15c64d1ccfdd27732"
+  },
+  "article_text": "PMC Open Access bucket, fetched 2026-12-23; 81,508 of 81,542 ORexp records placed in the text",
+  "software": {
+   "OPSIN": "2.10.0",
+   "RDKit": "2026.09.3",
+   "python": "3.12.3"
+  },
+  "bulk_sources": {
+   "PubChem": "CID-Synonym-filtered, CID-SMILES (2026-12-20)",
+   "COCONUT": "2026-12",
+   "NPAtlas": "2024-09",
+   "ChEMBL": "37"
+  },
+  "not_available_here": [
+   "Rfexp",
+   "ECDexp",
+   "the 8,328 withheld ORexp records (published as identifiers only)"
+  ]
+ },
+ "ORexp": {
+  "released": {
+   "records": 81542,
+   "with_structure": 28390,
+   "tier_A": 22578,
+   "tier_A_structures": 22279,
+   "unresolved": 53152,
+   "unresolved_by_group": {
+    "neither": 20622,
+    "named": 20230,
+    "label_only": 12300
+   }
+  },
+  "recovered_by_tier": {
+   "none": 41922,
+   "A_verified": 7303,
+   "stereo_incomplete": 1132,
+   "A_release_rule": 924,
+   "no_stereocentre": 431,
+   "A_axial_verified": 352,
+   "skeleton_only": 283,
+   "axis_unconfirmed": 260,
+   "literature_value": 259,
+   "unexplained_charge": 89,
+   "A_axial_release_rule": 67,
+   "relative_or_racemic": 60,
+   "conflict": 39,
+   "mixture": 29,
+   "gem_diol": 2
+  },
+  "A_verified_by_module": {
+   "text_heading": 5686,
+   "name_repair": 574,
+   "np_name_db": 563,
+   "text_label": 373,
+   "peptide": 107
+  },
+  "A_verified_by_group": {
+   "neither": 3904,
+   "label_only": 1797,
+   "named": 1602
+  },
+  "A_verified_structures": 7250,
+  "A_verified_structures_new_to_tier_A": 7182,
+  "blind_test_on_released_tier_A": {
+   "text_heading V1": {
+    "n": 13964,
+    "exact": 13941,
+    "skeleton": 13947
+   },
+   "text_label V1": {
+    "n": 12143,
+    "exact": 12093,
+    "skeleton": 12131
+   },
+   "text_label V2": {
+    "n": 2749,
+    "exact": 2709,
+    "skeleton": 2724
+   },
+   "text_heading V2": {
+    "n": 1296,
+    "exact": 1285,
+    "skeleton": 1286
+   }
+  },
+  "resolved_not_tier_A": {
+   "1 literature value": {
+    "records": 840
+   },
+   "2 racemic or relative name": {
+    "records": 28
+   },
+   "3 unassigned stereocentre": {
+    "records": 3066,
+    "full stereo printed elsewhere": 34
+   },
+   "4 no tetrahedral stereocentre": {
+    "records": 497
+   },
+   "5 HRMS formula mismatch": {
+    "records": 559,
+    "mass data of the full entry match": 218
+   },
+   "6 CIP mismatch": {
+    "records": 9
+   },
+   "7 PubChem name without formula match": {
+    "records": 665,
+    "mass data of the full entry match": 335
+   },
+   "8 opposite signs for one structure": {
+    "records": 142
+   },
+   "9 other": {
+    "records": 6
+   }
+  },
+  "recovered_to_tier_A": 587,
+  "unresolved_after_recovery": {
+   "1 verified, stereo complete": {
+    "named": 1894,
+    "label_only": 1823,
+    "neither": 3938
+   },
+   "2 structure below Tier A grade": {
+    "named": 1159,
+    "label_only": 622,
+    "neither": 1496
+   },
+   "3 literature value": {
+    "named": 451,
+    "label_only": 269,
+    "neither": 868
+   },
+   "4 parsed names nearby, mass data disagree or are ambiguous or absent": {
+    "named": 2886,
+    "label_only": 3108,
+    "neither": 4564
+   },
+   "5 name-like span that does not parse": {
+    "named": 7794,
+    "label_only": 2075,
+    "neither": 3696
+   },
+   "6 no systematic name in the entry": {
+    "named": 6045,
+    "label_only": 4398,
+    "neither": 6056
+   },
+   "7 text not available": {
+    "named": 1,
+    "label_only": 5,
+    "neither": 4
+   }
+  },
+  "unresolved_with_a_printed_formula": 33978,
+  "named_unresolved_taxonomy": {
+   "A trailing alias / label / salt / heading text on a systematic name": {
+    "records": 158,
+    "percent": 0.8,
+    "verified_tier_A": 40,
+    "any_structure": 54,
+    "examples": [
+     "(5Z,7E,24E)-(3S)-9,10-seco-5,7,10",
+     "(2Z)-3,7-Dimethylocta-2,6-dien-1-yl 1-O-[4-azido-4-deoxy-2,3-O-(tetraisopropyldisiloxane-1,3-diyl)-α-l-arabinopyranosyl]phosphate, triethylammonium salt",
+     "Diacetonide of [[1-13 C]-(2E,5S,6S,7R,8R,10E,12R,13S)-13-((tert-butyldimethylsilyl)oxy)-5,6,7-trihydroxy-3,8,12-trimethyltetradeca-2,10-dienoic acid][pantethein",
+     "Eicosyl 1-O-[4-azido-4-deoxy-2,3-O-(tetraisopropyldisiloxane-1,3-diyl)-α-l-arabinopyranosyl]phosphate triethylammonium salt",
+     "(E)-3-(3-Bromophenyl)-N-(((2R,3R,4R,5R)-4,5-dihydroxy-3-(hydroxymethyl)piperidin-2-yl)methyl)acrylamide or (5aR)-5a-C-((E)-3-(3-bromophenyl)acrylamido)methyl is",
+     "4′-methyl-CJ-17,572",
+     "Propyl 4-O-sulfonato-α-l-fucopyranosyl-(1→3)-β-d-glucopyranosyl Uronic Acid Disodium Salt",
+     "(2′E,6′E,10′Z)-5-[12S-Hydroxy-11-(hydroxymethyl)-3,7,15-trimethyl-2,6,10,14-hexadecatetraen-1-yl]-6-methyl-1,4-benzoquinone (fallaquinone)"
+    ]
+   },
+   "B PDF / OCR / spacing / hyphen damage in a systematic name": {
+    "records": 3175,
+    "percent": 15.7,
+    "verified_tier_A": 677,
+    "any_structure": 933,
+    "examples": [
+     "N-(Benzyl)benzyloxycarbonyl-5-amino-pentyl 3,4-di-O-acetyl-2-azido-6-Obenzyl-2-deoxy-D-galactopyranoside",
+     "(7 ′′ R)-7 ′′ -Ethoxyoleuropein",
+     "core 7 mucin-type O-glycan",
+     "Phenyl 2-O-benzoyl-3-O-benzyl-4,6-O-(2′-naphthyl)methylidene-1-thio-α-d-mannopyranoside",
+     "Rel-(7R,8S,7′S,8′R)-4,9,4′,9′-tetrahydroxy-3,3′-dimethoxy-7,7′-epoxylignan 9-O-β-d-glucopyranoside",
+     "(1′R,2′S,3R,9-a’R)-1′-(1H-Indol-3-yl)-2′-(5-methyl-1-phenyl-1H-pyrazole-4-carbonyl)-1′,2′,4-a’,5′,6′,7′,8′,8-a’,9′,9-a’-decahydrospiro[indoline-3,3′-pyrrolo[1,2",
+     "Benzyl 2-azido-2-deoxy-4,6-O-(1’,1’,3’,3’-tetraisopropyldisiloxanylidene)-3-O-triisopropylsilyl-αD-glucopyranosyl-(1→2)-3,4,6-tri-O-benzyl-β-D-glucopyranoside",
+     "2-N-Isobutyryl-5′-O-(2′′,3′′,4′′,6′′-tetra-O-benzoyl-β-d-galactopyranosyl) guanosine"
+    ]
+   },
+   "C peptide / amino-acid shorthand": {
+    "records": 389,
+    "percent": 1.9,
+    "verified_tier_A": 108,
+    "any_structure": 130,
+    "examples": [
+     "Boc-l-HypOAll-l-HseOAll-OMe",
+     "Fmoc-L-Ala-L-Val-L-Asp(t-Bu)-Ot-Bu",
+     "Fmoc-L-Thr-L-Ala-OH",
+     "Cyclo(-Boc-L-Ala-Bn-Gly-)",
+     "Boc-Val-Val-OtBu",
+     "Alloc-L-Val-D-Dpg-L-Hpg-L-Phe-L-Asp(O-Bn)-OBn",
+     "H-L-Orn(Boc)-OMe",
+     "Boc-Phg-OPrp"
+    ]
+   },
+   "D1 trivial or natural-product name": {
+    "records": 8234,
+    "percent": 40.7,
+    "verified_tier_A": 480,
+    "any_structure": 796,
+    "examples": [
+     "Sinulolide G",
+     "Talaropolyketone A",
+     "Hygrocin N",
+     "Xylasporin C",
+     "Chitonoidoside K1",
+     "Euphjatrophane H",
+     "Corilagiffithiin",
+     "Shecaocerenoside A"
+    ]
+   },
+   "D2 systematic derivative of a natural-product or trivial parent OPSIN lacks": {
+    "records": 1635,
+    "percent": 8.1,
+    "verified_tier_A": 54,
+    "any_structure": 124,
+    "examples": [
+     "1'-O-((R)-10-Tuberculostearyl)-2-O-palmitoyl-sn-glyceryl α-D-glucopyranosiduronic acid",
+     "(1R,3E,7E,11S,12S)-14-Oxo-3,7,18-dolabellatriene",
+     "23-(6-Methyl)heptanoic acid demalonylazalomycin F4-a ester",
+     "(±)-8-Methoxy-perilla ketone",
+     "(2R,3R)-Octa-O-benzyl-(-)-epigallocatechin 3-O-gallate",
+     "5-N,6-S-(N′-Octyliminomethylidene)-6-thio-1-deoxy-l-idonojirimycin",
+     "12-Acetyl-Drechslerine A",
+     "15,16-azo-ent-cleroda-3,13"
+    ]
+   },
+   "E protecting-group / semi-systematic shorthand": {
+    "records": 222,
+    "percent": 1.1,
+    "verified_tier_A": 11,
+    "any_structure": 46,
+    "examples": [
+     "N-Fmoc-MePhe-(2R,3R)-Hmp-OBn",
+     "Hexylated Boc-protected CT3 derivative",
+     "N-Boc-protected (R)-3-methyl-2-(4-methylphenylsulfonimidoyl)pyridine",
+     "3-OAc-28-O-[Suc-Thr(OMe)]-BN",
+     "Dibenzyl (S,S)-(Nα-Boc-Nω-nitroarginyl)-glycyl-aspartate",
+     "(20S, 24R)-Epoxy-3β-O-[3-p-(N’-Fmoc) aromatic ring-2-alanine]-dammarane-12β, 25-diol",
+     "(3S,4S,2’S)-tert-Butyl 2-[3-(Fmoc)amino-4-p-nitrobenzoyloxy-2-oxopyrrolidin-1-yl]-3-methylbutanoate",
+     "Dimethyl (2S,4-RS,5-RS,8S)-2,8-di-N-(Cbz)amino-4-oxiranyl-azelate"
+    ]
+   },
+   "F truncated or unbalanced name": {
+    "records": 20,
+    "percent": 0.1,
+    "verified_tier_A": 4,
+    "any_structure": 11,
+    "examples": [
+     "y-β-D-glucopyranoside",
+     "b-epidioxybenzo[3,4]pyrrolo[3',4':5,6]cyclohepta[1,2-b]indole-6(8H)-carboxylate",
+     "(+)-(1S,2R)-N-tert-Butyloxycarbonyl-2-(4-bromo-2,5-dimethoxyphenyl)cyclopropanecarboxamide ((+)-11b))",
+     "(+)-(11bS)-N-cyclohexyl-N-((S)-2,3-dihydro-1H-inden-1-yl)dinaphtho[2,1-d",
+     "e-3-carboxylate 1,1-dioxide",
+     "(+)-Tris-ent-beyeran-19-oic acid-[16,15-e",
+     "g-keto acid",
+     "di-(2,2,2-trichloroethoxycarbonylamino)-2,3-di-deoxy-α-D-galactopyranoside"
+    ]
+   },
+   "G axial / planar chirality or phane nomenclature": {
+    "records": 584,
+    "percent": 2.9,
+    "verified_tier_A": 107,
+    "any_structure": 263,
+    "examples": [
+     "(R)-6-((1R,2S)-1-hydroxy-2-(4-methoxyphenyl)but-3-en-1-yl)-2',4',5'-trimethyl-[1,1'-biphenyl]-2-carbaldehyde",
+     "(Ra)-1-Chloro-3-(indolin-1-yl)-10-methyl-9-(naphthalen-1-yl)acridin-10-ium tetrafluoroborate",
+     "(aR)-4,4′,7,7′-Tetrahydroxy-2,2′-dimethoxy-1,1′-biphenanthrene",
+     "(Sa)-(Rc)-1-(1-(2-(dimethylamino)-3-methylphenyl)-1H-indol-2-yl)ethan-1-ol",
+     "(Ra,cis,cis)-N-(8-chloro-4-oxo-2-phenylquinazolin-3(4H)-yl)-N-cinnamoylbenzamide",
+     "(Ra)-7-Chloro-9-(4-fluoronaphthalen-1-yl)-1,3,10-trimethylacridin-10-ium tetrafluoroborate",
+     "(Sa)-(Rc)-1-(1-(2-(dimethylamino)phenyl)-1H-indol-2-yl)-2-methylpropan-1-ol",
+     "(R,Z)-3-(2-fluoro-4-phenylbut-1-en-1-yl)-7-methyl-2-(1H-pyrrolo[2,3-b]pyridin-1-yl)isoquinolin-1(2H)-one"
+    ]
+   },
+   "H prose, generic class word or spectral text captured as a name": {
+    "records": 75,
+    "percent": 0.4,
+    "verified_tier_A": 15,
+    "any_structure": 22,
+    "examples": [
+     "Dimer F",
+     "(±)-Compound 1",
+     "fractions of sugar",
+     "Comparison of natural and synthetic calaxin",
+     "Diastereomer 1",
+     "Diastereomer 1",
+     "Diastereomer 1",
+     "Dimer H"
+    ]
+   },
+   "I1 relative / racemic / mixture descriptors": {
+    "records": 123,
+    "percent": 0.6,
+    "verified_tier_A": 3,
+    "any_structure": 27,
+    "examples": [
+     "1,6-Di-O-acetyl-2,3-dideoxy-2,3-difluoro-α/β-D-galactopyranoside",
+     "(2-S*,4-S*)-4-Amino-N-(4-methoxybenzyl)-5-oxotetrahydrofuran-2-carboxamide",
+     "(±)-7-Methoxychamanetin",
+     "3,5-di-O-benzyl-2-deoxy-2-fluoro-1-O-(N-[phenyl]trifluoroacetimidoyl)-α/β-D-lyxofuranoside",
+     "rel-8S-Acetyloxy-7R-hydroxy-5R,10R-β-elemene",
+     "1,6-Di-O-acetyl-2,3,4-trideoxy-2,3-difluoro-4-iodo-α/β-D-glucopyranose",
+     "(±)-5-Hydroxydiphenylalazine A",
+     "rac"
+    ]
+   },
+   "I2 clean systematic name OPSIN rejects (locant, valence or stereo error)": {
+    "records": 5615,
+    "percent": 27.8,
+    "verified_tier_A": 395,
+    "any_structure": 762,
+    "examples": [
+     "7β,15,18-Trihydroxyabieta-8,11,13-triene",
+     "(2S)-2-amino-3-[4′-(2″-naphthyl)-2′-phenylpyrimidin-6′-yl]propanoic acid hydrochloride",
+     "4-Methoxyphenyl 3,4-O-isopropylidene-β-D-fucopyrano-2-uloside",
+     "(S)-1′-Benzyl-4-(2-fluoroethoxy)-3,4-dohydrospiro[[2]benzopyran-1,4′-piperidine]",
+     "Ketomemicin C-432-A",
+     "(S)-6,6'-Difluoro-1,1,1',1'-tetramethyl-1,1',4,4'-tetrahydro-2H,2'H-3,3'-spirobi[cyclopenta[b]indole]",
+     "6β,20S-Dihydroxy-6α-methylpregn-4-ene-3,11-dione",
+     "(5S,11S)-2-(tert-butyl)-6,11-dihydro-12H-5,11-methanodibenzo[b,f]azocin-12-one"
+    ]
+   }
+  },
+  "downstream": {
+   "tier_A_structures": [
+    22279,
+    29461
+   ],
+   "enantiomer_pairs": [
+    663,
+    833
+   ],
+   "structure_solvent_units_589nm": [
+    21676,
+    28717
+   ],
+   "scaffolds": [
+    7216,
+    9679
+   ],
+   "articles_with_tier_A": [
+    2446,
+    3117
+   ],
+   "recovered_licence": {
+    "CC BY": 4961,
+    "CC BY-NC": 1726,
+    "CC BY-NC-ND": 613,
+    "CC BY-NC-SA": 3
+   },
+   "explicit_sign": 6753
+  }
+ },
+ "IRexp": {
+  "records": 230946,
+  "with_structure": 96973,
+  "no_structure": 133973,
+  "tiers": {
+   "none": 125815,
+   "B": 45792,
+   "D": 23456,
+   "C": 20674,
+   "X": 8158,
+   "A": 7051
+  },
+  "by_released_status": {
+   "no structure": {
+    "placed": 122476,
+    "no_match": 82399,
+    "ok": 36920,
+    "ambiguous": 1047,
+    "nearer_heading": 1902,
+    "paired_heading": 208
+   },
+   "tier A, OCSR": {
+    "placed": 30,
+    "ok": 17,
+    "exact": 17,
+    "skeleton": 17,
+    "no_match": 12,
+    "nearer_heading": 1
+   },
+   "tier A, text": {
+    "placed": 6773,
+    "no_match": 1040,
+    "ok": 5462,
+    "exact": 5424,
+    "skeleton": 5424,
+    "nearer_heading": 207,
+    "ambiguous": 44,
+    "paired_heading": 20
+   },
+   "tier B, OCSR": {
+    "placed": 17755,
+    "no_match": 8142,
+    "ok": 9041,
+    "exact": 7174,
+    "skeleton": 8454,
+    "nearer_heading": 427,
+    "ambiguous": 102,
+    "paired_heading": 43
+   },
+   "tier B, text": {
+    "placed": 25205,
+    "ok": 20502,
+    "exact": 20111,
+    "skeleton": 20121,
+    "no_match": 4043,
+    "nearer_heading": 406,
+    "ambiguous": 239,
+    "paired_heading": 15
+   },
+   "tier C, OCSR": {
+    "placed": 209,
+    "no_match": 31,
+    "ok": 162,
+    "exact": 152,
+    "skeleton": 161,
+    "ambiguous": 2,
+    "nearer_heading": 14
+   },
+   "tier C, text": {
+    "placed": 17723,
+    "ok": 10101,
+    "exact": 9768,
+    "skeleton": 9773,
+    "no_match": 7052,
+    "nearer_heading": 334,
+    "ambiguous": 216,
+    "paired_heading": 20
+   },
+   "tier D, OCSR": {
+    "placed": 12236,
+    "no_match": 6669,
+    "nearer_heading": 347,
+    "ok": 5105,
+    "exact": 2997,
+    "skeleton": 3708,
+    "ambiguous": 104,
+    "paired_heading": 11
+   },
+   "tier D, text": {
+    "placed": 8024,
+    "no_match": 2197,
+    "ok": 5674,
+    "exact": 5611,
+    "skeleton": 5612,
+    "nearer_heading": 87,
+    "ambiguous": 64,
+    "paired_heading": 2
+   }
+  },
+  "new_verified_structures": {
+   "records": 36713,
+   "of_which_quarantined_before": 4558,
+   "distinct": 35436,
+   "new_to_IRexp": 34356
+  }
+ },
+ "cross_dataset": {
+  "articles": {
+   "ORexp": 8134,
+   "IRexp": 19859,
+   "shared": 3781
+  },
+  "pmcid_inchikey": {
+   "ORexp": 27238,
+   "IRexp": 91646,
+   "shared": 4234,
+   "shared_skeleton": 4648
+  },
+  "pmcid_label": {
+   "ORexp": 57866,
+   "IRexp": 19645,
+   "shared": 1964
+  },
+  "label_only_same_label_in_article": {
+   "rows": 12297,
+   "one_structure_in_ORexp": 85,
+   "one_structure_in_IRexp": 86
+  },
+  "named_same_label_in_article": {
+   "rows": 20096,
+   "one_structure_in_ORexp": 38,
+   "one_structure_in_IRexp": 130
+  },
+  "blind_label_propagation": {
+   "tested": 2348,
+   "agree": 1953
+  },
+  "same_entry_links": {
+   "links": 27992,
+   "ORexp_records": 25564,
+   "with_mass_evidence": 25256,
+   "with_NMR_in_IRexp": 10424,
+   "status": {
+    "[α] Tier A | IR newly verified": 1849,
+    "[α] Tier A | IR no structure": 1433,
+    "[α] Tier A | IR structure": 3823,
+    "[α] newly verified | IR newly verified": 1580,
+    "[α] newly verified | IR no structure": 629,
+    "[α] newly verified | IR structure": 653,
+    "[α] other structure | IR newly verified": 280,
+    "[α] other structure | IR no structure": 565,
+    "[α] other structure | IR structure": 848,
+    "[α] unresolved | IR newly verified": 672,
+    "[α] unresolved | IR no structure": 13288,
+    "[α] unresolved | IR structure": 2372
+   },
+   "IRexp_structure_vs_ORexp_tier_A": {
+    "IR tier A text": {
+     "n": 308,
+     "exact": 301,
+     "skeleton": 303
+    },
+    "IR tier B OCSR": {
+     "n": 935,
+     "exact": 628,
+     "skeleton": 874
+    },
+    "IR tier B text": {
+     "n": 1135,
+     "exact": 1070,
+     "skeleton": 1078
+    },
+    "IR tier C OCSR": {
+     "n": 14,
+     "exact": 14,
+     "skeleton": 14
+    },
+    "IR tier C text": {
+     "n": 723,
+     "exact": 689,
+     "skeleton": 693
+    },
+    "IR tier D OCSR": {
+     "n": 497,
+     "exact": 262,
+     "skeleton": 354
+    },
+    "IR tier D text": {
+     "n": 211,
+     "exact": 196,
+     "skeleton": 197
+    }
+   }
+  },
+  "ion_transport": {
+   "rows": 13466,
+   "articles": 1880,
+   "shared_with_ORexp": 0,
+   "shared_with_IRexp": 13,
+   "structure_linked_rows": 2343
+  }
+ },
+ "hand_check": {
+  "ORexp_A_verified": {
+   "note": "three random draws read against the article text; the rules were tightened after each draw, so the pooled figure describes the rules before the last guards",
+   "draws": [
+    40,
+    36,
+    40
+   ],
+   "distinct_records": 115,
+   "wrong": 6,
+   "wrong_classes": {
+    "methyl ester read as a free anion (now excluded)": 1,
+    "axis of a bridged biaryl lost (now excluded)": 1,
+    "one heading naming two stereoisomers (now excluded)": 3,
+    "author's own name is inconsistent (N2 for N6 on lysine)": 1
+   },
+   "still_accepted_after_guards": 110,
+   "known_wrong_among_those": 1
+  },
+  "ORexp_A_release_rule_no_mass_data": {
+   "read": 14,
+   "wrong": 2
+  },
+  "IRexp_new": {
+   "read": 20,
+   "wrong": 0
+  }
+ },
+ "side_experiments": {
+  "opsin_version_alone": {
+   "unresolved_names_tested": 19167,
+   "parsed_by_2.8.0": 46,
+   "parsed_by_2.9.0": 46,
+   "parsed_by_2.10.0": 706,
+   "released_structures_changed_by_2.10.0_on_raw_names": 37
+  },
+  "peptide_parser": {
+   "cross_check_against_OPSIN": {
+    "tested": 90,
+    "disagree": 0
+   },
+   "names_parsed": 143,
+   "records": 143
+  },
+  "axial_names": {
+   "names_with_an_axis": 666,
+   "printed_descriptor_confirmed_by_RDKit": 436,
+   "contradicted": 79,
+   "no_unambiguous_descriptor": 151
+  },
+  "database_vs_printed_IUPAC_same_entry": {
+   "compared": 59,
+   "exact": 45,
+   "skeleton": 56
+  },
+  "ncbi_elink": {
+   "articles": 8134,
+   "pmc_pccompound": {
+    "articles_with_links": 2942,
+    "links": 8472
+   },
+   "pubmed_pccompound": {
+    "articles_with_links": 484,
+    "links": 3741
+   },
+   "pubmed_pccompound_publisher": {
+    "articles_with_links": 1,
+    "links": 14
+   },
+   "unique_formula_rule_blind_test": {
+    "n": 89,
+    "exact": 58,
+    "skeleton": 64
+   }
+  },
+  "chembl_37_doc_label": {
+   "ORexp_articles": 104,
+   "IRexp_articles": 148,
+   "unresolved_records_in_them": 533,
+   "label_plus_formula_blind_test": {
+    "n": 54,
+    "exact": 52,
+    "skeleton": 54
+   },
+   "new_records": 201
+  },
+  "doi_name_formula_COCONUT_NPAtlas": {
+   "blind_test": {
+    "n": 868,
+    "exact": 860,
+    "skeleton": 866
+   },
+   "new_records": 87
+  },
+  "ocsr_pilot_main_text_figures": {
+   "images": 170,
+   "molecules": 688,
+   "complete structures": 407,
+   "articles": 59,
+   "records": 220,
+   "label and formula match": 53,
+   "... with every stereocentre drawn": 32,
+   "pool_records_with_label_and_formula": 12881
+  },
+  "tier_A_suspects": {
+   "file": "tier_a_suspects.csv",
+   "records": 91,
+   "net_negative_charge_no_counter_ion": 58,
+   "entry_heading_gives_another_structure": 23,
+   "net_positive": 8,
+   "other": 2
+  }
+ }
+}
